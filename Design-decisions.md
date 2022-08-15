@@ -5,6 +5,7 @@ To be fair, a big reason Icepool is in Python is simply because I'm familiar wit
 * Popularity. As of 2022 Python seems to be held by most to be one of the top two most popular programming languages. This has several benefits:
   * People are more likely to already know the basic syntax.
   * There is a large ecosystem of existing and future packages that could be used with Icepool.
+  * The core language will continue to be improved.
 * Favorable syntax.
   * The culture favors elegance in syntax.
   * Support for operator overloading.
@@ -14,9 +15,11 @@ To be fair, a big reason Icepool is in Python is simply because I'm familiar wit
 * No need for compilation.
 * Runnable on the Web via Pyodide without any explicit installation process.
 
-## Quantity datatype: Exact BigInts
+One potential downside of Python is performance. However, I find that constant factors rarely matter in this case: while dice problems can get large enough that exponential-time algorithms will take longer than the best constant factors can overcome, they tend to be small enough that low-order polynomial algorithms are good enough even with a poor constant factor.
 
+## Quantity datatype: Exact fractions using BigInts
 
+`int64` won't work well because it quickly runs into overflow problems. `float64` is fast, especially with math packages such as NumPy. In fact, I used numpy of early versions of Icepool (then called hdroller). However, the final pool algorithm doesn't actually take advantage of NumPy, so I dropped it. Using exact fractions is more informative, makes debugging easier, and obviates any concerns about precision.
 
 ## Icecup plotting: Chart.js
 
