@@ -12,7 +12,7 @@ To be fair, a big reason Icepool is in Python is simply because I'm familiar wit
   * Integers are arbitrary-precision by default.
   * Standard library provides much utility.
 * No need for compilation.
-* Runnable on the Web via Pyodide.
+* Runnable on the Web via Pyodide without any explicit installation process.
 
 ## Quantity datatype: Exact BigInts
 
