@@ -1,6 +1,8 @@
-## Python
+## Programming language: Python
 
-## Integer quantities
+## Quantity datatype: BigInts
 
-## Chart.js for Icecup
+## Icecup plotting: Chart.js
+
+
 
