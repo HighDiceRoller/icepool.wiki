@@ -1,1 +1,1 @@
-[Design decisions](Design_decisions)
+[Design decisions](Design-decisions)
