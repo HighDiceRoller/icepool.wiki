@@ -3,9 +3,9 @@
 To be fair, a big reason Icepool is in Python is simply because I'm familiar with it. However, I do think Python has a lot going for it:
 
 * Popularity. As of 2022 Python seems to be held by most to be one of the top two most popular programming languages. This has several benefits:
-  * People are more likely to already know the basic syntax.
-  * There is a large ecosystem of existing and future packages that could be used with Icepool.
-  * The core language will continue to be improved.
+  * Users are more likely to already know the basic syntax.
+  * There is a large ecosystem of packages that could be used with Icepool.
+  * The core language will continue to be improved in terms of performance and portability.
 * Favorable syntax.
   * The culture favors elegance in syntax.
   * Support for operator overloading.
