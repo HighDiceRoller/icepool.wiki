@@ -29,3 +29,5 @@ At first I was thinking to use Matplotlib for this purpose, which is easy to acc
 * Matplotlib takes a long time to plot.
 
 So I ended up using Chart.js instead.
+
+## Eager versus lazy evaluation
