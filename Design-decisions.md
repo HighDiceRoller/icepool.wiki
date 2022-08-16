@@ -31,3 +31,7 @@ At first I was thinking to use Matplotlib for this purpose, which is easy to acc
 So I ended up using Chart.js instead.
 
 ## Eager versus lazy evaluation
+
+For dice I used eager evaluation, since this is more conventional and makes debugging easier. The one exception are comparators, where it is unknown whether the user wants a boolean result comparing the dice objects, or a die result representing the comparison of the rolls of the dice.
+
+Pools are lazy in the sense that they don't automatically expand to all possible rolls like they do in multiset enumeration algorithms such as those used by Troll and AnyDice. This is essential for efficient pool calculation.
