@@ -19,7 +19,7 @@ One potential downside of Python is performance. However, I find that constant f
 
 ## Quantity datatype: Exact fractions using BigInts
 
-`int64` won't work well because it quickly runs into overflow problems. `float64` is fast, especially with math packages such as NumPy. In fact, I used numpy of early versions of Icepool (then called hdroller). However, the final pool algorithm doesn't actually take advantage of NumPy, so I dropped it. Using exact fractions is more informative, makes debugging easier, and obviates any concerns about precision.
+`int64` won't work well because it quickly runs into overflow problems. `float64` is fast, especially with math packages such as NumPy. In fact, I used NumPy in early versions of Icepool (then called hdroller). However, the final pool algorithm doesn't actually take advantage of NumPy, so I dropped it. This also has the nice side effect of noticeably decreasing loading time when run through Pyodide. Using exact fractions is more informative, makes debugging easier, and obviates any concerns about precision.
 
 ## Icecup plotting: Chart.js
 
