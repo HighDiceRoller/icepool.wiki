@@ -35,3 +35,18 @@ So I ended up using Chart.js instead.
 For dice I used eager evaluation, since this is more conventional and makes debugging easier. The one exception are comparators, where it is unknown whether the user wants a boolean result comparing the dice objects, or a die result representing the comparison of the rolls of the dice.
 
 Pools are lazy in the sense that they don't automatically expand to all possible rolls like they do in multiset enumeration algorithms such as those used by Troll and AnyDice. This is essential for efficient pool calculation.
+
+## Name and icon
+
+"Icepool" is "dice pool" with the space and first letter removed.
+
+The blue and white come from "ice".
+
+The icon is the face of a d6, but with seven pips:
+
+* Seven is considered a lucky number.
+* "Icepool" has seven letters.
+* The seven pips are in the pattern of an "I", the first letter of "Icepool".
+* Seven is one higher than can be rolled on a standard d6.
+  * This can be read in an aspirational sense: being one pip above what the conventionally possible.
+  * Or in a satirical sense: a bug in the code produces an implausible result.
