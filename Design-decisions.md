@@ -48,5 +48,5 @@ The icon is the face of a d6, but with seven pips:
 * "Icepool" has seven letters.
 * The seven pips are in the pattern of an "I", the first letter of "Icepool".
 * Seven is one higher than can be rolled on a standard d6.
-  * This can be read in an aspirational sense: being one pip above what the conventionally possible.
+  * This can be read in an aspirational sense: being one pip above the conventionally possible.
   * Or in a satirical sense: a bug in the code produces an implausible result.
