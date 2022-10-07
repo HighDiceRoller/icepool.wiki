@@ -50,3 +50,4 @@ The icon is the face of a d6, but with seven pips:
 * Seven is one higher than can be rolled on a standard d6.
   * This can be read in an aspirational sense: being one pip above the conventionally possible.
   * Or in a satirical sense: a bug in the code produces an implausible result.
+* The standard RPG dice set has seven dice.
