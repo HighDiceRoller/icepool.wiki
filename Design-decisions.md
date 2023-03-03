@@ -15,7 +15,7 @@ To be fair, a big reason Icepool is in Python is simply because I'm familiar wit
 * No need for compilation.
 * Runnable on the Web via Pyodide without any explicit installation process.
 
-One potential downside of Python is performance. However, I find that constant factors rarely matter in this case: while dice problems can get large enough that exponential-time algorithms will take longer than the best constant factors can overcome, they tend to be small enough that low-order polynomial algorithms are good enough even with a poor constant factor.
+One downside of Python is performance: Python itself is not known for speed, and going through a browser / WASM adds another factor. However, I find that constant factors are less important in this case: while dice problems can get large enough that exponential-time algorithms will take longer than the best constant factors can overcome, they tend to be small enough that low-order polynomial algorithms are good enough even with a poor constant factor.
 
 ## Quantity datatype: Exact fractions using BigInts
 
@@ -28,7 +28,7 @@ At first I was thinking to use Matplotlib for this purpose, which is easy to acc
 * Matplotlib takes a long time to load.
 * Matplotlib takes a long time to plot.
 
-So I ended up using Chart.js instead.
+So I ended up using Chart.js instead. I considered D3.js, but despite being appropriately named for use in a dice project, I really only needed some simple line and area plots, so I considered it a bit overkill.
 
 ## Eager versus lazy evaluation
 
