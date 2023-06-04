@@ -15,9 +15,10 @@ To be fair, a big reason Icepool is in Python is simply because I'm familiar wit
 * No need for compilation.
 * Runnable on the Web via Pyodide without any explicit installation process.
 
-One downside of Python is performance: Python itself is not known for speed, and going through a browser / WASM adds another factor. However, constant factors are usually less important in this case: while dice problems can get large enough that exponential-time algorithms will take longer than the best constant factors can overcome, they tend to be small enough that low-order polynomial algorithms are good enough even with a poor constant factor.
+There are some downsides:
 
-Python's dynamic typing does allow for some fancy dice creation syntax. Though this comes at the price of a rather difficult typing system.
+* Performance: Python itself is not known for speed, and going through a browser / WASM adds another factor. However, constant factors are usually less important in this case: while dice problems can get large enough that exponential-time algorithms will take longer than the best constant factors can overcome, they tend to be small enough that low-order polynomial algorithms are good enough even with a poor constant factor.
+* The typing system is not great. Mypy often struggles with inference, and function signatures are not always easy to work with.
 
 ## Quantity datatype: Exact fractions using BigInts
 
