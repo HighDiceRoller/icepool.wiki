@@ -85,7 +85,7 @@ The *D&D* 5e *DMG* pp. 82-83 (see also [D&D Beyond](https://www.dndbeyond.com/so
 
 Here's a graph:
 
-![](/img/lanchester_dmg.png)
+![](https://gitlab.com/highdiceroller/hdroller/-/wikis/img/lanchester_dmg.png)
 
 Note: The *DMG* instructs to sum the XP values of the monsters together before applying the multiplier. Therefore, a linear factor is already accounted for, and so the curve above is of $`x^{\ell-1}`$ rather than $`x^{\ell}`$.
 
