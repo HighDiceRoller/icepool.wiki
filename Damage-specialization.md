@@ -11,3 +11,14 @@ $$
 $$
 
 where $A = \max_i a_i$, i.e. the damage of your strongest type, and $B$ is the number of damage types for which you deal more than $A / m$ damage.
+
+Suppose you have a cost structure where the total cost is $C = \sum_i a_i^p$ for some parameter $p$.
+
+* A full specialist has expected damage $C^{1/p} \left(1 + \frac{m - 1}{n} \right)$.
+* A full generalist has expected damage $m \left( \frac{C}{n} \right)^{1/p}$.
+
+Equating the two, we have
+
+$$
+\left(1 + \frac{m - 1}{n} \right)^p = \frac{m^p}{n}
+$$
