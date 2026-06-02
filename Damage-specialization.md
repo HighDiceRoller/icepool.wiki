@@ -22,3 +22,8 @@ Equating the two, we have
 $$
 1 + \frac{m - 1}{n} = \frac{m}{n^{1/p}}
 $$
+
+Some integer-ish solutions:
+
+* $m = 2, n = 4, p = 2$
+* $m = 3, n \approx 4.24, p = 3$
