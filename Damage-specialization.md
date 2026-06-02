@@ -25,7 +25,7 @@ $$
 
 Some integer-ish solutions:
 
-| $p$ | $m$ | $n$ |
+| $p$ | $m$ ultiplier | $n$ umber of damage types|
 |-----|-----|-----|
 | 2 | 3 | 4 |
 | 2 | 4 | 9 |
