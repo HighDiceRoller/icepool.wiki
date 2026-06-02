@@ -20,5 +20,5 @@ Suppose you have a cost structure where the total cost is $C = \sum_i a_i^p$ for
 Equating the two, we have
 
 $$
-\left(1 + \frac{m - 1}{n} \right)^p = \frac{m^p}{n}
+1 + \frac{m - 1}{n} = \frac{m}{n^{1/p}}
 $$
