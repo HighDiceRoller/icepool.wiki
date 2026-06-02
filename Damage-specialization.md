@@ -10,4 +10,4 @@ $$
 \end{cases}
 $$
 
-where $A$ is $\max_i a_i$, i.e. the damage of your strongest type, and $B$ is the number of damage types for which you deal more than $A / m$ damage.
+where $A = \max_i a_i$, i.e. the damage of your strongest type, and $B$ is the number of damage types for which you deal more than $A / m$ damage.
