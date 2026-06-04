@@ -12,4 +12,12 @@ Graphing this out, we can get a reasonably flat curve for $p = 2, m = 3$ or vice
 
 ## 2. Multiple units
 
-If you have multiple units on both sides, and each opposing unit's weakness is chosen at random, then it makes sense to have each of your units specialize in a different damage type. The likelihood is high that you can match a lot of your units with enemy damage types even with few damage types per unit, so I expect this to favor specialization more than the 1v1 scenario.
+If you have multiple units on both sides, and each opposing unit's weakness is chosen at random, then it makes sense to have each of your units specialize in a different damage type. In a crude model where you only consider one of your units and the chance at least one of the $q$ enemy units will be weak to at least one of your damage types, the expected damage becomes
+
+$$
+\left(\frac{1}{x}\right)^{1/p} \left(m \left(1 - \left(1 - x\right)^q \right) + \left(1 - x\right)^q \right)
+$$
+
+With no other changes, this tends to favor fewer damage types since it's more likely they will get to hit a weakness anyways.
+
+For, say, $q = 4$, some flatness can be maintained by increasing $p$ to 4 or 5. Increasing $m$ tends to produce a optimum somewhere in the middle.
