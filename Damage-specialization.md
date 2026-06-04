@@ -20,4 +20,4 @@ $$
 
 With no other changes, this tends to favor fewer damage types since it's more likely they will get to hit a weakness anyways.
 
-For, say, $q = 4$, some flatness can be maintained by increasing $p$ to 4 or 5. Increasing $m$ tends to produce a optimum somewhere in the middle. [Desmos.](https://www.desmos.com/calculator/joejrbbelk)
+For, say, $q = 4$, some flatness can be maintained by increasing $p$ to 4 or 5. Meanwhile, increasing $m$ can produce a system where generalists are preferred against a random single target while specialists are preferred against multiple random targets. [Desmos.](https://www.desmos.com/calculator/joejrbbelk)
